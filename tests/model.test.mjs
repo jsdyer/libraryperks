@@ -1,21 +1,43 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { cleanLines } from '../web/model.mjs';
-test('trims, removes blanks and preserves first-seen order', () => {
-  assert.deepEqual(cleanLines('  Halifax\nLangley\nHalifax\n\nVancouver  '), {
-    text: 'Halifax\nLangley\nVancouver', count: 3, removed: 1,
-  });
-});
-test('supports Windows and old Mac line endings', () => {
-  assert.equal(cleanLines('a\r\nb\ra').text, 'a\nb');
-});
-test('empty text and whitespace produce an empty result', () => {
-  assert.deepEqual(cleanLines(' \n\t'), { text: '', count: 0, removed: 0 });
-});
-test('preserves case and Unicode', () => {
-  assert.equal(cleanLines('Québec\nquébec\n東京\nQuébec').text, 'Québec\nquébec\n東京');
-});
-test('treats markup as ordinary text', () => {
-  assert.equal(cleanLines('<script>alert(1)</script>\n<script>alert(1)</script>').text, '<script>alert(1)</script>');
-});
-test('rejects non-text input', () => { assert.throws(() => cleanLines(null), TypeError); });
+import {readFileSync} from 'node:fs'
+import {test} from 'node:test'
+import assert from 'node:assert/strict'
+import {prepare,filter,budget,asCSV,accessNames} from '../web/model.mjs'
+const db=JSON.parse(readFileSync('web/data/resources.json'))
+const rows=prepare(db)
+test('evidence coverage, library and service identity',()=>{
+ assert.equal(rows.length,102)
+ assert.equal(new Set(rows.map(r=>r.id)).size,rows.length)
+ assert.equal(new Set(rows.map(r=>r.service)).size,46)
+ assert.equal(new Set(rows.map(r=>r.system.region)).size,13)
+ assert.equal(new Set(rows.map(r=>r.library)).size,17)
+ for(const r of rows){
+  assert.ok(accessNames[r.access])
+  assert.ok(r.sources.length>0&&r.sources.length<=2)
+  assert.ok(r.sources.every(s=>s.startsWith('https://')&&new URL(s).hostname.endsWith('.ca')))
+  if(r.access==='conflict')assert.ok(r.sources.length===2&&!r.limit)
+  if(r.limit)assert.ok(Number.isInteger(r.limit.quantity)&&r.limit.quantity>0)
+ }
+})
+test('aliases, accents, combined selection and saves',()=>{
+ assert.equal(filter(rows,{q:'langley repair'})[0].service,'auto')
+ assert.equal(filter(rows,{q:'montreal',service:'pressreader'}).length,1)
+ assert.equal(filter(rows,{q:'OReilly'}).length,2)
+ assert.equal(filter(rows,{service:'ancestry',access:'branch'}).length,4)
+ assert.deepEqual(filter(rows,{savedOnly:true},new Set([rows[0].id])),[rows[0]])
+})
+test('no missing, incompatible or conflicting numeric limits in a chart',()=>{
+ const group=budget(rows,4)
+ assert.equal(group.length,6)
+ assert.equal(group.find(x=>x.r.library==='toronto').films,4)
+ assert.equal(group.find(x=>x.r.library==='vancouver').films,2)
+ assert.equal(group.find(x=>x.r.library==='ottawa'),undefined)
+ assert.throws(()=>budget(rows,0))
+ assert.ok(!group.some(x=>x.r.service!=='kanopy'))
+})
+test('a new record is searchable and export quotes fields',()=>{
+ const row={...db.offers[0],library:'new-site',name:'Example "A"'}
+ const expansion={offers:[row],libraries:[{id:'new-site',region:'BC',name:'Test library',aliases:['New town']}]}
+ const results=filter(prepare(expansion),{q:'New town'})
+ assert.equal(results.length,1)
+ assert.ok(asCSV(results,'2026-12-23').includes('"Example ""A"""'))
+})

@@ -1,16 +1,27 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "libraryperks",
+  "title": "Library Perks",
+  "description": "Compare what Canadian library cards unlock, from movies and newspapers to courses and family records. Check access rules and follow the library’s own link.",
+  "category": "places",
+  "tags": [
+    "libraries",
+    "library cards",
+    "Canada",
+    "digital resources",
+    "Kanopy",
+    "PressReader",
+    "Libby",
+    "courses",
+    "genealogy",
+    "streaming"
+  ],
+  "icon": "library-big",
+  "url": "/libraryperks/",
+  "source": "https://github.com/jsdyer/libraryperks",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Selected digital services and access conditions from Canadian public library websites. Checked December 23, 2026. Availability can change."
   }
 }

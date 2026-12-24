@@ -1,40 +1,84 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="lagoon">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="referrer" content="no-referrer">
+<title>Find free digital services with a Canadian library card · CoolCode</title>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<a class="skip" href="#find">Skip to directory</a>
+<div class="mast">
+<header><a href="https://coolcode.ca/">← CoolCode</a><b>{{TITLE}}</b><a href="{{SOURCE_URL}}">Code &amp; data ↗</a></header>
+<div id="main">
+<div class="hero">
+<div>
+<div class="stamp">Canada • Public libraries • 23 Dec 2026</div>
+<h1>What’s on your<br> <i>library card?</i></h1>
+<p>Find films, classes, newspapers and family records. Check what you can use at home and when you’ll need to visit a branch.</p>
+{{COMMITMENTS}}
+</div>
+<svg class="cardart" role="img" aria-label="Illustrated public library card with a stack of colourful books" viewBox="0 0 440 240">
+<g transform="rotate(9 240 100)"><rect x="125" y="23" width="272" height="165" rx="14" fill="#9adad2"/><path d="M125 53H397" stroke="#103e3a" stroke-width="18"/></g>
+<g transform="rotate(-9 214 131)">
+<rect x="47" y="49" width="284" height="171" rx="16" fill="#05302e"/>
+<rect x="44" y="42" width="284" height="171" rx="14" fill="#ffda72" stroke="#143d3a" stroke-width="3"/>
+<text x="65" y="79" font-family="Georgia,serif" font-size="24" fill="#153d39" font-weight="bold">Public Library</text>
+<path d="M44 94H328" stroke="#153d39" stroke-width="3"/>
+<path stroke="#153d39" stroke-width="4" d="M66 121h76m-76 14h54"/>
+<path stroke="#153d39" stroke-width="28" stroke-dasharray="3 3 5 4 2 1 4 2 5 2 1 3" d="M65 176h95"/>
+<g stroke="#153d39" stroke-width="2.5">
+<rect x="212" y="112" width="19" height="78" rx="3" fill="#ee7853"/>
+<rect x="231" y="125" width="23" height="65" rx="3" fill="#fef9e8"/>
+<path d="M254 120l18-6 21 69-18 6Z" fill="#87cdc3"/>
+<path d="M213 125h17m-17 7h17m4 44h17m18-10 17-5m-93 30h112"/></g></g>
+<path d="M52 17l6 19 18 6-18 5-6 19-6-19-18-5 18-6ZM386 177l8 22 21 7-21 8-8 22-7-22-22-8 22-7Z" fill="#ffae86"/>
+</svg>
+</div>
+</div>
+</div>
+<main class="wrap">
+<section id="find" aria-label="Search library benefits">
+<div class="fields">
+<label>Search by city, service or topic<input id="q" type="search" autocomplete="off" placeholder="Try Langley, jazz or family"></label>
+<label>Library system<select id="system"><option value="">All systems</option></select></label>
+<label>Service<select id="service"><option value="">All services</option></select></label>
+<label>Access<select id="access"><option value="">Any access</option></select></label>
+</div>
+<div class="shortcuts"><span>Explore</span>
+<button data-service="kanopy">Film tickets</button><button data-service="pressreader">Newspapers</button><button data-service="ancestry">Family history</button><button data-system="fraser-valley">Fraser Valley</button><button id="reset">Show all</button></div>
+</section>
+<section id="compare" aria-labelledby="compareTitle" hidden>
+<div class="intro"><div><div class="stamp">Film night / Kanopy</div><h2 id="compareTitle">How many films can you watch?</h2>
+<p id="estimate">Compare monthly ticket allowances with a sample title price. Ticket costs vary by title.</p></div>
+<label>Tickets per film<select id="cost"><option value="1">1 ticket</option><option value="2" selected>2 tickets</option><option value="3">3 tickets</option><option value="4">4 tickets</option><option value="5">5 tickets</option></select></label></div>
+<div id="bars"></div>
+<p class="sub" id="comparisonNote"></p>
+</section>
+<section id="results" aria-label="Service listings">
+<div class="line"><div><h2 id="title">Find a library benefit</h2>
+<div role="status" id="count">Loading the reviewed directory…</div></div>
+<div class="controls"><button id="saved" aria-pressed="false">Saved (0)</button><button id="export">CSV ↓</button><button id="print">Print</button></div></div>
+<div id="facts"></div>
+<div id="list"></div><button id="more" hidden>See more</button>
+<noscript><p>Enable JavaScript to filter the directory. You can also <a href="./data/resources.json">read the data and source links</a>.</p></noscript>
+</section>
+<!-- common-use-links -->
+<section class="method"><h2>Before you sign in</h2>
+<p>Use the library’s own link. This directory never needs your card number, PIN or address. A reciprocal or visitor card may have different privileges. Check with the library if your card type isn’t covered.</p>
+<p id="coverage"></p>
+<details><summary>What is included and how is it checked?</summary>
+<p>Each listing is one service at one library system. The official library or government pages beside it describe who can use it and any published limits. These examples don’t cover every local benefit. An empty search means we have no matching listing.</p>
+<p>Kanopy tickets and hoopla borrows are different units. The chart divides a published monthly ticket allowance by your selected cost and rounds down. It assumes no tickets spent yet and excludes ticket-free titles, unclear limits and sources that disagree. Click a bar for the linked evidence.</p>
+<p>Some accounts require a separate provider sign-up. “Branch only” applies when the source specifically requires a visit. “Check terms” means details are incomplete. Use <a href="./data/resources.json">the complete reviewed directory</a> to inspect the records.</p></details>
+<p>Search and saves stay in this tab. Reloading clears the shortlist. Page links include only public filters and the sample ticket cost. Service links take you to the library. CoolCode counts aggregate visits.</p>
+<p>Also explore <a href="https://coolcode.ca/libraryworkbench/">Library Workbench</a> for 3D printing costs and digitization services.</p>
+</section>
+<footer><a href="https://coolcode.ca/">CoolCode.ca</a> {{ISSUE_LINK}}</footer>
+</main>
+</body></html>

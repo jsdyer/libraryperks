@@ -84,7 +84,7 @@ class BuildTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     build(self.root)
         manifest.write_text('[{"slug":"data","title":"Data","description":"Some data"}]')
-        (self.root / "web/data").mkdir()
+        (self.root / "web/data").mkdir(exist_ok=True)
         with self.assertRaisesRegex(ValueError, "collides"):
             build(self.root)
 
@@ -103,6 +103,8 @@ class BuildTests(unittest.TestCase):
             (folder / (name + ".html")).write_text(markup)
         build(self.root)
         out = self.root / "dist" / "records"
+        self.edit(id="coolcode-tool-template", url="/coolcode-tool-template/", source="https://github.com/jsdyer/coolcode-tool-template")
+        build(self.root)
         self.assertNotIn("tool-finder.js", (out / "index.html").read_text())
         self.edit(id="example", url="/example/", source="https://github.com/jsdyer/example")
         build(self.root)
@@ -111,6 +113,8 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(text.count("tool-finder.js"), int(path.stem in {"index", "count", "finder"}))
             self.assertNotIn("tool-metrics.js", text)
         self.assertIn('referrerpolicy="no-referrer"', (out / "index.html").read_text())
+        self.edit(id="coolcode-tool-template", url="/coolcode-tool-template/", source="https://github.com/jsdyer/coolcode-tool-template")
+        build(self.root)
         self.assertNotIn("tool-finder.js", (out.parent / "index.html").read_text())
 
     def test_url_matches_tool_id(self):

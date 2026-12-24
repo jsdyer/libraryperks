@@ -1,0 +1,1360 @@
+{
+  "reviewed": "2026-12-23",
+  "libraries": [
+    {
+      "id": "fraser-valley",
+      "name": "Fraser Valley Regional Library",
+      "region": "BC",
+      "aliases": [
+        "FVRL",
+        "Abbotsford",
+        "Chilliwack",
+        "Delta",
+        "Harrison Hot Springs",
+        "Hope",
+        "Kent",
+        "Langley",
+        "City of Langley",
+        "Township of Langley",
+        "Maple Ridge",
+        "Mission",
+        "Pitt Meadows",
+        "Port Coquitlam",
+        "White Rock"
+      ],
+      "directory": "https://www.fvrl.bc.ca/municipalities"
+    },
+    {
+      "id": "vancouver",
+      "name": "Vancouver Public Library",
+      "region": "BC",
+      "aliases": [
+        "VPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "richmond",
+      "name": "Richmond Public Library",
+      "region": "BC",
+      "aliases": [
+        "Richmond BC"
+      ],
+      "directory": null
+    },
+    {
+      "id": "calgary",
+      "name": "Calgary Public Library",
+      "region": "AB",
+      "aliases": [
+        "CPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "edmonton",
+      "name": "Edmonton Public Library",
+      "region": "AB",
+      "aliases": [
+        "EPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "saskatoon",
+      "name": "Saskatoon Public Library",
+      "region": "SK",
+      "aliases": [
+        "SPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "winnipeg",
+      "name": "Winnipeg Public Library",
+      "region": "MB",
+      "aliases": [
+        "WPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "toronto",
+      "name": "Toronto Public Library",
+      "region": "ON",
+      "aliases": [
+        "TPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "ottawa",
+      "name": "Ottawa Public Library",
+      "region": "ON",
+      "aliases": [
+        "OPL",
+        "BPO",
+        "Bibliothèque publique d’Ottawa"
+      ],
+      "directory": null
+    },
+    {
+      "id": "montreal",
+      "name": "Bibliothèques de Montréal",
+      "region": "QC",
+      "aliases": [
+        "Montreal",
+        "Montréal"
+      ],
+      "directory": null
+    },
+    {
+      "id": "new-brunswick",
+      "name": "New Brunswick Public Library Service",
+      "region": "NB",
+      "aliases": [
+        "Moncton",
+        "Fredericton",
+        "Saint John",
+        "Nouveau-Brunswick",
+        "NBPLS"
+      ],
+      "directory": null
+    },
+    {
+      "id": "halifax",
+      "name": "Halifax Public Libraries",
+      "region": "NS",
+      "aliases": [
+        "HPL",
+        "Dartmouth",
+        "Bedford",
+        "Lower Sackville",
+        "Halifax Regional Municipality"
+      ],
+      "directory": null
+    },
+    {
+      "id": "pei",
+      "name": "Prince Edward Island Public Library Service",
+      "region": "PE",
+      "aliases": [
+        "PEI",
+        "Charlottetown",
+        "Summerside"
+      ],
+      "directory": null
+    },
+    {
+      "id": "newfoundland",
+      "name": "Newfoundland & Labrador Public Libraries",
+      "region": "NL",
+      "aliases": [
+        "Newfoundland and Labrador",
+        "St. John’s",
+        "Corner Brook",
+        "NLPL"
+      ],
+      "directory": null
+    },
+    {
+      "id": "yukon",
+      "name": "Yukon Public Libraries",
+      "region": "YT",
+      "aliases": [
+        "Whitehorse",
+        "Dawson City"
+      ],
+      "directory": "https://yukon.ca/en/get-library-card"
+    },
+    {
+      "id": "yellowknife",
+      "name": "Yellowknife Public Library",
+      "region": "NT",
+      "aliases": [
+        "Yellowknife",
+        "NWT"
+      ],
+      "directory": null
+    },
+    {
+      "id": "nunavut",
+      "name": "Nunavut Public Library Services",
+      "region": "NU",
+      "aliases": [
+        "Iqaluit",
+        "NPLS"
+      ],
+      "directory": null
+    }
+  ],
+  "offers": [
+    {
+      "library": "fraser-valley",
+      "service": "auto",
+      "name": "Auto Repair Source",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Look up repair diagrams and printable maintenance instructions. FVRL card and residence in a community with a branch required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "bchistory",
+      "name": "BC Historical Newspapers",
+      "topic": "News",
+      "access": "resident",
+      "rule": "Find old ads and photographs in digitized B.C. newspapers. FVRL limits its collection to local cardholders.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "newsstream",
+      "name": "Canadian Newsstream",
+      "topic": "News",
+      "access": "resident",
+      "rule": "Search Canadian newspapers, including coverage from smaller communities. Use a local FVRL card.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Borrow ebooks, magazines and audio in Libby or use a browser. For cardholders living in an FVRL community.",
+      "sources": [
+        "https://www.fvrl.bc.ca/fvrl-overdrive",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "resident",
+      "rule": "Learn a new software package or a creative skill. FVRL requires a card and residence in a community with an FVRL branch.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library?page=2"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "mango",
+      "name": "Mango Languages",
+      "topic": "Languages",
+      "access": "resident",
+      "rule": "Practise everyday conversations. Use a card registered to a community served by FVRL.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library?page=2"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "resident",
+      "rule": "Read international newspapers and magazines. FVRL restricts its online collections to cardholders in its service area.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library?page=2"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "naxos",
+      "name": "Naxos Music Library",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Play classical music, soundtracks or classic rock and read the album notes. For local FVRL cardholders.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library?page=2"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "naxos-jazz",
+      "name": "Naxos Jazz",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Build a jazz playlist with the library’s Naxos subscription. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library?page=2"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "bookflix",
+      "name": "BookFlix",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Pair children’s stories with nonfiction for young readers in an FVRL community.",
+      "sources": [
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Vancouver residents with a VPL card can set up Kanopy. Kanopy Kids does not spend tickets.",
+      "sources": [
+        "https://www.vpl.ca/borrowing/limits-holds-charges/digital",
+        "https://www.vpl.ca/digital-library/kanopy-streaming"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 10
+      }
+    },
+    {
+      "library": "vancouver",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "VPL lists remote access for cardholders. Find software, photography and business classes.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "oreilly",
+      "name": "O’Reilly Learning",
+      "topic": "Courses",
+      "access": "resident",
+      "rule": "Remote access for Vancouver residents. VPL confirms access through 2026. Check the library page before planning a course next year.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "craft",
+      "name": "Craft & Hobby",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Learn a new craft with online lessons. Available anywhere with a VPL card.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "mango",
+      "name": "Mango Languages",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Use conversation lessons from anywhere with a VPL card.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "ielts",
+      "name": "Road to IELTS",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Practise with the academic or general module. VPL lists access from anywhere for cardholders.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "ancestry",
+      "name": "Ancestry Library Edition",
+      "topic": "Research",
+      "access": "branch",
+      "rule": "Visit a VPL location to search family records, including census and military sources.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/ancestry-library-edition"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Vancouver residents can borrow up to 10 regular titles for 21 days and place 20 holds. Express titles have separate rules.",
+      "sources": [
+        "https://www.vpl.ca/borrowing/limits-holds-charges/digital"
+      ]
+    },
+    {
+      "library": "vancouver",
+      "service": "mauril",
+      "name": "Mauril",
+      "topic": "Languages",
+      "access": "open",
+      "rule": "Use CBC and Radio-Canada stories to practise French and English. VPL lists access for everyone.",
+      "sources": [
+        "https://www.vpl.ca/digital-library/online-courses"
+      ]
+    },
+    {
+      "library": "richmond",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Instant movies, music, books and comics. Requires a Richmond resident’s library card.",
+      "sources": [
+        "https://www.yourlibrary.ca/hoopla/"
+      ]
+    },
+    {
+      "library": "richmond",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Open the Libby guide for ebooks, magazines and audiobooks. Check your Richmond card’s digital privileges.",
+      "sources": [
+        "https://www.yourlibrary.ca/ebooks-and-audiobooks/"
+      ]
+    },
+    {
+      "library": "richmond",
+      "service": "bookflix",
+      "name": "BookFlix",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Read children’s stories and nonfiction with puzzles and games. Check card eligibility on the library page.",
+      "sources": [
+        "https://www.yourlibrary.ca/ebooks-and-audiobooks/"
+      ]
+    },
+    {
+      "library": "richmond",
+      "service": "pronunciator",
+      "name": "Pronunciator",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Try language lessons and practice tools using your Richmond card.",
+      "sources": [
+        "https://www.yourlibrary.ca/online-learning/"
+      ]
+    },
+    {
+      "library": "richmond",
+      "service": "solaro",
+      "name": "Solaro",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Find online tutoring and school study material with a Richmond library card.",
+      "sources": [
+        "https://www.yourlibrary.ca/online-learning/"
+      ]
+    },
+    {
+      "library": "calgary",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Create a Kanopy account with your library card, PIN and email. Kanopy Kids is ticket-free.",
+      "sources": [
+        "https://www.calgarylibrary.ca/read-learn-and-explore/digital-library/kanopy/"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 14
+      }
+    },
+    {
+      "library": "calgary",
+      "service": "gale",
+      "name": "Gale Courses",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Enrol in instructor-led classes with your card. Read the requirements first. The library cannot drop you or move you after registration.",
+      "sources": [
+        "https://www.calgarylibrary.ca/read-learn-and-explore/digital-library/gale-courses"
+      ]
+    },
+    {
+      "library": "edmonton",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "The library lists three to seven days per loan and unlimited Kanopy Kids. Most EPL licences are for Edmonton residents.",
+      "sources": [
+        "https://www.epl.ca/borrowing-guide/",
+        "https://www.epl.ca/browse-streaming-movies/"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 30
+      }
+    },
+    {
+      "library": "edmonton",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "conflict",
+      "rule": "The borrowing guide says 5 items a month. A streaming page also mentions 10. Check the balance in hoopla before planning a movie night.",
+      "sources": [
+        "https://www.epl.ca/borrowing-guide/",
+        "https://www.epl.ca/browse-streaming-movies/"
+      ]
+    },
+    {
+      "library": "edmonton",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow up to 15 titles for 21 days and place up to 15 holds with an eligible card.",
+      "sources": [
+        "https://www.epl.ca/borrowing-guide/"
+      ]
+    },
+    {
+      "library": "edmonton",
+      "service": "nyt",
+      "name": "The New York Times",
+      "topic": "News",
+      "access": "card",
+      "rule": "Three days per pass. The borrowing guide lists one pass per newspaper account.",
+      "sources": [
+        "https://www.epl.ca/borrowing-guide/"
+      ]
+    },
+    {
+      "library": "edmonton",
+      "service": "theatre",
+      "name": "Theatre in Video",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Watch stage productions including Shakespeare. EPL says most licensed resources are for Edmonton residents.",
+      "sources": [
+        "https://www.epl.ca/browse-streaming-movies/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Watch independent films, documentaries or classics. Check the service for the ticket allowance on your own card.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Stream or download TV, books, movies and music. Check the app for your card’s current limit.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "mixed",
+      "rule": "The mobile app requires a library hotspot visit every 48 hours. The Globe and Mail is only available on site.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Choose ebooks, audiobooks and magazines in the digital collection.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "ancestry",
+      "name": "Ancestry Library Edition",
+      "topic": "Research",
+      "access": "branch",
+      "rule": "Use the library’s network to explore records from Canada, the UK and the US.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Follow the library’s app setup directions to access video courses on technology or creative work.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "mango",
+      "name": "Mango Languages",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Practise languages or try the Little Pim collection for children.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "saskatoon",
+      "service": "tumble",
+      "name": "TumbleBooks",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Read animated stories with sound. The library lists a separate Tumble Biblio Enfants collection in French.",
+      "sources": [
+        "https://saskatoonlibrary.ca/collections/digital/"
+      ]
+    },
+    {
+      "library": "winnipeg",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Link a library card and PIN to Kanopy. Unused tickets expire at the end of each month.",
+      "sources": [
+        "https://guides.wpl.winnipeg.ca/kanopyguide"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 15
+      }
+    },
+    {
+      "library": "winnipeg",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "Use the library’s computers or sign in on your own device. The library lists unlimited borrows without holds.",
+      "sources": [
+        "https://guides.wpl.winnipeg.ca/pressreader"
+      ]
+    },
+    {
+      "library": "winnipeg",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "The library lists 25 simultaneous loans and 20 holds. Magazines have no borrowing limit.",
+      "sources": [
+        "https://guides.wpl.winnipeg.ca/overdrive"
+      ]
+    },
+    {
+      "library": "winnipeg",
+      "service": "major-dailies",
+      "name": "Canadian Major Dailies",
+      "topic": "News",
+      "access": "branch",
+      "rule": "Search full-text newspaper articles at a library branch. The library restricts this particular collection to on-site use.",
+      "sources": [
+        "https://guides.wpl.winnipeg.ca/canmajordailiesguide"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Individual films can use 2 or 4 tickets. Find free titles with the zero-ticket filter. Kanopy Kids is unlimited.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/getting-started-with-kanopy/"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 16
+      }
+    },
+    {
+      "library": "toronto",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Try movies, music and comics. Toronto excludes hoopla’s ebook and audiobook collections from its subscription.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/hoopla-help/"
+      ],
+      "limit": {
+        "unit": "borrows",
+        "quantity": 8
+      }
+    },
+    {
+      "library": "toronto",
+      "service": "ancestry",
+      "name": "Ancestry Library Edition",
+      "topic": "Research",
+      "access": "branch",
+      "rule": "Use a branch computer or join the library Wi-Fi on your own device to search census and family records.",
+      "sources": [
+        "https://blogs.tpl.ca/database-guides/2026/07/getting-started-with-ancestry-library-edition/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "See full newspaper pages including the Toronto Star. Check the newspaper page for individual coverage.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/digital-newspapers/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "newsstream",
+      "name": "Canadian Newsstream",
+      "topic": "News",
+      "access": "card",
+      "rule": "Read the text of articles from Canadian papers. Use PressReader if you need the printed layout.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/digital-newspapers/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "nyt",
+      "name": "The New York Times",
+      "topic": "News",
+      "access": "card",
+      "rule": "Open the library’s newspaper guide for current news and archived articles.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/digital-newspapers/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "wsj",
+      "name": "The Wall Street Journal",
+      "topic": "News",
+      "access": "card",
+      "rule": "Follow the library link under Full Digital Access for business reporting.",
+      "sources": [
+        "https://tpl.ca/downloads-ebooks/digital-newspapers/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Use your TPL card to explore video courses in software, business or photography.",
+      "sources": [
+        "https://tpl.ca/elearning/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "mango",
+      "name": "Mango Languages",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Practise interactive language courses, including English as a second language.",
+      "sources": [
+        "https://tpl.ca/elearning/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "oreilly",
+      "name": "O’Reilly Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Find technical ebooks and video training through the library’s eLearning page.",
+      "sources": [
+        "https://tpl.ca/elearning/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "gale",
+      "name": "Gale Courses",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Try an instructor-led course in business, accounting or creative writing.",
+      "sources": [
+        "https://tpl.ca/elearning/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "ielts",
+      "name": "Road to IELTS",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Choose the general or academic module for exercises and practice tests.",
+      "sources": [
+        "https://tpl.ca/elearning/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "broadway",
+      "name": "Broadway on Demand",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Find stage performances, dance recordings and behind-the-scenes programmes online.",
+      "sources": [
+        "https://tpl.ca/books-video-music/video/"
+      ]
+    },
+    {
+      "library": "toronto",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Find the OverDrive setup guide and borrow ebooks in Libby.",
+      "sources": [
+        "https://tpl.ca/using-the-library/services/mobile-apps/"
+      ]
+    },
+    {
+      "library": "ottawa",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "conflict",
+      "rule": "The service page lists 8 monthly tickets. Its getting-started guide still lists 12. Confirm in Kanopy. Both sources exempt Kanopy Kids.",
+      "sources": [
+        "https://forms.biblioottawalibrary.ca/en/resources/kanopy",
+        "https://collections.biblioottawalibrary.ca/en/getting-started-kanopy"
+      ]
+    },
+    {
+      "library": "ottawa",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Register with an email address and a valid library card. Temporary downloads require the mobile app.",
+      "sources": [
+        "https://collections.biblioottawalibrary.ca/en/resources/hoopla"
+      ],
+      "limit": {
+        "unit": "borrows",
+        "quantity": 4
+      }
+    },
+    {
+      "library": "ottawa",
+      "service": "creativebug",
+      "name": "Creativebug",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Find video classes on painting, knitting and sewing through the library app directory.",
+      "sources": [
+        "https://forms.biblioottawalibrary.ca/en/library-apps-0"
+      ]
+    },
+    {
+      "library": "ottawa",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Use the library edition for self-paced video lessons.",
+      "sources": [
+        "https://forms.biblioottawalibrary.ca/en/library-apps-0"
+      ]
+    },
+    {
+      "library": "ottawa",
+      "service": "cantook",
+      "name": "Cantook",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Download French ebooks or listen to Canadian audiobooks.",
+      "sources": [
+        "https://forms.biblioottawalibrary.ca/en/library-apps-0"
+      ]
+    },
+    {
+      "library": "ottawa",
+      "service": "cloudlibrary",
+      "name": "CloudLibrary Express",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Try a popular English ebook or audiobook with a seven-day loan.",
+      "sources": [
+        "https://forms.biblioottawalibrary.ca/en/library-apps-0"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "Use a Montréal library card to read newspapers and magazines from Québec and abroad.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Use OverDrive or the Libby app for the English collection. Look for Prêtnumérique for French titles.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "pretnumerique",
+      "name": "Prêtnumérique",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow digital books in French through the Montréal partner platform.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "filmfriend",
+      "name": "Myfilmfriend",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Explore movies from Québec, the rest of Canada and around the world with a library card.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "eureka",
+      "name": "Eureka",
+      "topic": "News",
+      "access": "card",
+      "rule": "Search news coverage by keyword through the library’s digital newspaper page.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "montreal",
+      "service": "mozaik",
+      "name": "Mozaïk",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Find online courses in the former Toutapprendre collection with your library card.",
+      "sources": [
+        "https://montreal.ca/en/topics/digital-library"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "Sign in with a library card for full-page newspapers and magazines.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow ebooks and audiobooks through OverDrive. Use Prêtnumérique for French material.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "pretnumerique",
+      "name": "Prêtnumérique",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow French ebooks and audiobooks. The interface is available in English or French.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "newsstream",
+      "name": "Canadian Newsstream",
+      "topic": "News",
+      "access": "card",
+      "rule": "Read full-text Canadian newspaper coverage, including some French material.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "rosetta",
+      "name": "Rosetta Stone",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Try foundational language lessons through the library’s skills directory.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "new-brunswick",
+      "service": "tumble",
+      "name": "TumbleBooks",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Use a library card to open animated read-along stories for children.",
+      "sources": [
+        "https://www.gnb.ca/en/topic/education-training/public-libraries/apps-online-resources.html"
+      ]
+    },
+    {
+      "library": "halifax",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Sign in with a card and PIN. Kanopy Kids has unlimited viewing without tickets.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/resources-types/movies-music/",
+        "https://www.halifaxpubliclibraries.ca/news/libby-overdrive-kanopy-require-pins-starting-november-3/"
+      ],
+      "limit": {
+        "unit": "tickets",
+        "quantity": 10
+      }
+    },
+    {
+      "library": "halifax",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Stream or download music, films and books using an eligible card.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/resources-types/movies-music/"
+      ],
+      "limit": {
+        "unit": "borrows",
+        "quantity": 3
+      }
+    },
+    {
+      "library": "halifax",
+      "service": "ancestry",
+      "name": "Ancestry Library Edition",
+      "topic": "Research",
+      "access": "branch",
+      "rule": "Use a library computer or join a Halifax branch’s Wi-Fi to explore family records.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/resources/local-and-family-history/",
+        "https://www.halifaxpubliclibraries.ca/blogs/post/gifts-from-the-library/"
+      ]
+    },
+    {
+      "library": "halifax",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "mixed",
+      "rule": "At home, re-enter your card and PIN every 30 days. Some publications are unavailable remotely.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/resources-types/magazines-newspapers/"
+      ]
+    },
+    {
+      "library": "halifax",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow ebooks, audio and magazines. Library card and PIN required.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/blogs/post/meet-libby-by-overdrive/",
+        "https://www.halifaxpubliclibraries.ca/news/libby-overdrive-kanopy-require-pins-starting-november-3/"
+      ]
+    },
+    {
+      "library": "halifax",
+      "service": "linkedin",
+      "name": "LinkedIn Learning",
+      "topic": "Courses",
+      "access": "card",
+      "rule": "Follow the library’s sign-in guide for professional and creative courses.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/blogs/post/how-to-learn-with-linkedin-learning/"
+      ]
+    },
+    {
+      "library": "halifax",
+      "service": "medici",
+      "name": "medici.tv",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Watch ballet, opera, jazz and concerts from a branch or at home with your library card.",
+      "sources": [
+        "https://www.halifaxpubliclibraries.ca/resources-types/movies-music/"
+      ]
+    },
+    {
+      "library": "pei",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Borrow ebooks or audiobooks online. Popular titles can have waitlists.",
+      "sources": [
+        "https://www.princeedwardisland.ca/en/information/education-and-early-years/ebooks-audiobooks-online-resources"
+      ]
+    },
+    {
+      "library": "pei",
+      "service": "saltwire",
+      "name": "SaltWire",
+      "topic": "News",
+      "access": "branch",
+      "rule": "Read local reporting on a public library computer in a PEI branch.",
+      "sources": [
+        "https://www.princeedwardisland.ca/en/information/education-and-early-years/ebooks-audiobooks-online-resources"
+      ]
+    },
+    {
+      "library": "pei",
+      "service": "pei-news",
+      "name": "PEICanada",
+      "topic": "News",
+      "access": "branch",
+      "rule": "Open Island papers on public computers at library branches.",
+      "sources": [
+        "https://www.princeedwardisland.ca/en/information/education-and-early-years/ebooks-audiobooks-online-resources"
+      ]
+    },
+    {
+      "library": "pei",
+      "service": "ohdio",
+      "name": "Radio-Canada OHdio",
+      "topic": "Books",
+      "access": "guide",
+      "rule": "Find French audiobooks with immediate access and no waiting list. Follow the link in the library guide.",
+      "sources": [
+        "https://www.princeedwardisland.ca/en/information/education-and-early-years/ebooks-audiobooks-online-resources"
+      ]
+    },
+    {
+      "library": "newfoundland",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "The August 2026 change allows 10 holds and 5 active loans. Magazines remain available without a waitlist.",
+      "sources": [
+        "https://nlpl.ca/about-the-digital-library/",
+        "https://nlpl.ca/ebooks-and-more/"
+      ]
+    },
+    {
+      "library": "newfoundland",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "Read editions in multiple languages through the library’s newspaper and magazine login.",
+      "sources": [
+        "https://nlpl.ca/ebooks-and-more/"
+      ]
+    },
+    {
+      "library": "yukon",
+      "service": "pressreader",
+      "name": "PressReader",
+      "topic": "News",
+      "access": "card",
+      "rule": "Look for the PressReader link under e-magazines. Check your card privileges with Yukon Public Libraries.",
+      "sources": [
+        "https://yukon.ca/en/arts-and-culture/read-listen-and-watch-library"
+      ]
+    },
+    {
+      "library": "yukon",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Use the library links for streaming movies, ebooks, music and audiobooks.",
+      "sources": [
+        "https://yukon.ca/en/arts-and-culture/read-listen-and-watch-library"
+      ]
+    },
+    {
+      "library": "yukon",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "card",
+      "rule": "Choose the OverDrive links for ebooks, digital magazines and audiobooks.",
+      "sources": [
+        "https://yukon.ca/en/arts-and-culture/read-listen-and-watch-library"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "libby",
+      "name": "Libby / OverDrive",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Yellowknife residents need a library card and PIN for OverDrive.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/ebooks-and-audiobooks"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "hoopla",
+      "name": "hoopla",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Select NWT Public Library Services when creating your hoopla account. An email and active library card are required.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/ebooks-and-audiobooks"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "food",
+      "name": "A to Z World Food",
+      "topic": "Research",
+      "access": "card",
+      "rule": "Look up recipes by country and discover the food traditions behind them.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/online-resources"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "freegal",
+      "name": "Freegal Music",
+      "topic": "Films & music",
+      "access": "card",
+      "rule": "Use a library card and PIN to stream music or download songs.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/online-resources"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "rocket",
+      "name": "Rocket Languages",
+      "topic": "Languages",
+      "access": "card",
+      "rule": "Follow language tutorials online with a library card and PIN.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/online-resources"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "freading",
+      "name": "Freading",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Open to Northwest Territories residents with a public library card and PIN. Offers ebooks.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/online-resources"
+      ]
+    },
+    {
+      "library": "yellowknife",
+      "service": "nnels",
+      "name": "NNELS",
+      "topic": "Books",
+      "access": "special",
+      "rule": "Available to eligible people with print disabilities. Ask your community library about accessible books.",
+      "sources": [
+        "https://www.yellowknife.ca/city-facilities/library/digital-services/online-resources"
+      ]
+    },
+    {
+      "library": "nunavut",
+      "service": "cbc",
+      "name": "CBC Corner",
+      "topic": "Films & music",
+      "access": "open",
+      "rule": "Discover Canadian audio and video in English and French. The library describes the portal as open to everyone.",
+      "sources": [
+        "https://www.publiclibraries.nu.ca/cbccorner"
+      ]
+    },
+    {
+      "library": "nunavut",
+      "service": "gale-academic",
+      "name": "Gale Academic OneFile",
+      "topic": "Research",
+      "access": "guide",
+      "rule": "Follow the library’s Academic OneFile link for journals. Ask the branch about remote sign-in requirements.",
+      "sources": [
+        "https://www.publiclibraries.nu.ca/index.php/gale"
+      ]
+    },
+    {
+      "library": "nunavut",
+      "service": "worldbook",
+      "name": "World Book",
+      "topic": "Research",
+      "access": "guide",
+      "rule": "Explore encyclopedias for children and adults. Follow the library guide for account requirements.",
+      "sources": [
+        "https://www.publiclibraries.nu.ca/worldbook"
+      ]
+    },
+    {
+      "library": "nunavut",
+      "service": "nnels",
+      "name": "NNELS",
+      "topic": "Books",
+      "access": "special",
+      "rule": "Eligible readers with print disabilities can find DAISY, electronic braille and audio formats.",
+      "sources": [
+        "https://www.publiclibraries.nu.ca/index.php/nnels"
+      ]
+    }
+  ]
+}
