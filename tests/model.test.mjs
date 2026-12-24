@@ -19,6 +19,8 @@ test('evidence coverage, library and service identity',()=>{
  }
 })
 test('aliases, accents, combined selection and saves',()=>{
+ assert.equal(filter(rows,{q:'BC'}).length,rows.filter(r=>r.system.region==='BC').length)
+ assert.equal(filter(rows,{q:'Nova Scotia'}).length,rows.filter(r=>r.system.region==='NS').length)
  assert.equal(filter(rows,{q:'langley repair'})[0].service,'auto')
  assert.equal(filter(rows,{q:'montreal',service:'pressreader'}).length,1)
  assert.equal(filter(rows,{q:'OReilly'}).length,2)
@@ -39,5 +41,7 @@ test('a new record is searchable and export quotes fields',()=>{
  const expansion={offers:[row],libraries:[{id:'new-site',region:'BC',name:'Test library',aliases:['New town']}]}
  const results=filter(prepare(expansion),{q:'New town'})
  assert.equal(results.length,1)
+ delete expansion.libraries[0].aliases
+ assert.equal(filter(prepare(expansion),{q:'British Columbia'}).length,1)
  assert.ok(asCSV(results,'2026-12-23').includes('"Example ""A"""'))
 })

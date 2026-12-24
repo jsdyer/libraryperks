@@ -22,6 +22,10 @@ with sync_playwright() as api:
         page.wait_for_selector('[data-ready="yes"]')
         def fits():assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
         fits()
+        page.locator('.skip').focus()
+        page.keyboard.press('Enter')
+        assert page.evaluate('document.activeElement.id')=='q'
+        assert page.input_value('#service')=='kanopy'
         page.select_option('#cost','4')
         assert page.locator('#bars a').count()==6
         assert '4 films' in page.locator('#bars a').filter(has_text='Toronto').inner_text()

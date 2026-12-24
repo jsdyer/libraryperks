@@ -31,7 +31,7 @@ h3{font-size:1.65rem}
 .fields{display:grid;grid-template-columns:1.35fr 1.2fr 1fr .85fr;gap:12px}
 label{display:block;min-width:0}
 input,select{display:block;width:100%;height:45px;font:400 1rem system-ui;letter-spacing:0;text-transform:none;margin-top:5px}
-.shortcutS,.shortcuts{margin-top:14px;font-size:.88rem;gap:7px}
+.shortcuts{margin-top:14px;font-size:.88rem;gap:7px}
 .shortcuts span{font-weight:650;margin-right:5px}.shortcuts button{border-radius:22px;padding:7px 14px}
 #reset{margin-left:auto;border:none;text-decoration:underline}
 #compare{border:1px solid #94caba;background:var(--mint);padding:21px 24px;border-radius:17px;margin-bottom:25px}
@@ -44,7 +44,7 @@ input,select{display:block;width:100%;height:45px;font:400 1rem system-ui;letter
 .bar{display:block;height:15px;border-radius:3px;background:#afdcca}
 .bar i{display:block;height:100%;background:#11665a;border-radius:3px}
 #bars b{text-align:right;font-variant-numeric:tabular-nums}
-#bars a:last-child .bar i{background:var(--accent)}
+
 #bars a span:first-child{text-decoration:underline}
 .sub{font-size:.83rem}
 .line{margin:24px 0 12px}.controls{gap:6px}
@@ -81,6 +81,9 @@ select,input{padding:7px 6px;height:42px}.shortcuts button{padding:7px 10px;font
 #reset{margin-left:0}.line{align-items:flex-start}#list{gap:12px}
 }
 @media(max-width:359px){.cardart{display:none}h1{max-width:100%}.hero .stamp{font-size:.58rem}}
+@media screen{
+.external::after{content:"";display:inline-block;width:.72em;height:.72em;background:currentColor;margin-left:.32em;clip-path:polygon(18% 0,100% 0,100% 82%,84% 82%,84% 27%,11% 100%,0 89%,73% 16%,18% 16%)}
+}
 @media print{
 .mast{color:var(--ink);background:white;padding-bottom:0}
 .hero p,.mast a,h1 i,.hero .stamp{color:var(--ink)}

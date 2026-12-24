@@ -8,7 +8,7 @@ const el=(tag,txt,css)=>{
   return node
 }
 function link(label,url) {
-  const a=el('a',label+' ↗')
+  const a=el('a',label,'external')
   if(!url.startsWith('https://')) throw new Error('Invalid source URL')
   a.href=url;a.target='_blank';a.rel='noopener noreferrer'
   return a
@@ -62,7 +62,7 @@ function showChart(){
   const bars=$('bars');bars.replaceChildren()
   for(const {r,tickets,films} of groups) {
     const a=el('a')
-    a.href='#'+detailId(r)
+    a.href='#system='+r.library+'&service=kanopy&cost='+$('cost').value
     a.onclick=e=>{
       e.preventDefault()
       if(!$(detailId(r))){capacity=filtered.length;showList()}
@@ -80,7 +80,7 @@ function showChart(){
 }
 function saveLabel(b,r){
   b.setAttribute('aria-pressed',String(saved.has(r.id)))
-  b.textContent=saved.has(r.id)?'✓ Saved':'+ Save'
+  b.textContent=saved.has(r.id)?'Saved':'+ Save'
   b.setAttribute('aria-label',b.textContent+' · '+r.name+' at '+r.system.name)
 }
 function savedLabel(){
@@ -146,6 +146,7 @@ async function init() {
   for(const k of fields)$(k).onchange=()=>update()
   $('cost').onchange=()=>{showChart();updateHash()}
   $('q').oninput=()=>update()
+  document.querySelector('.skip').onclick=e=>{e.preventDefault();$('q').focus()}
   $('reset').onclick=()=>{clear();update()}
   document.querySelectorAll('[data-system],[data-service]').forEach(b=>{
     b.onclick=()=>b.dataset.service?explore('service',b.dataset.service):explore('system',b.dataset.system)

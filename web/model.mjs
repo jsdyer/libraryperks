@@ -6,21 +6,31 @@ export const accessNames = {
 export const normalize = value => String(value).toLowerCase().normalize('NFD')
  .replace(/\p{M}/gu,'').replace(/['’]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
 
+const regions = {
+  AB:'Alberta', BC:'British Columbia Colombie-Britannique', MB:'Manitoba',
+  NB:'New Brunswick Nouveau-Brunswick', NL:'Newfoundland and Labrador Terre-Neuve-et-Labrador',
+  NS:'Nova Scotia Nouvelle-Écosse', NT:'Northwest Territories Territoires du Nord-Ouest',
+  NU:'Nunavut', ON:'Ontario', PE:'Prince Edward Island Île-du-Prince-Édouard', QC:'Québec',
+  SK:'Saskatchewan', YT:'Yukon'
+}
+
 export function prepare(db) {
   const systems=new Map(db.libraries.map(l=>[l.id,l]))
   return db.offers.map(item=>{
     const library=systems.get(item.library)
     if(!library)throw new Error('Unknown library')
-    const key=normalize([item.name,item.topic,item.rule,library.name,library.region,...library.aliases,accessNames[item.access]].join(' '))
+    const key=normalize([item.name,item.topic,item.rule,library.name,library.region,regions[library.region],...(library.aliases??[]),accessNames[item.access]].join(' '))
     return {...item,system:library,key,id:item.library+'--'+item.service}
   })
 }
 
 export function filter(rows,{q='',system='',service='',access='',savedOnly=false},saved=new Set()){
-  const words=normalize(q).split(' ')
+  const term=normalize(q)
+  const province=term.toUpperCase()
+  const words=term.split(' ')
   return rows.filter(r=>(!system||r.library===system)&&(!service||r.service===service)
     &&(!access||r.access===access)&&(!savedOnly||saved.has(r.id))
-    &&words.every(word=>r.key.includes(word)))
+    &&(Object.hasOwn(regions,province)?r.system.region===province:words.every(word=>r.key.includes(word))))
 }
 
 export function budget(rows,cost) {
