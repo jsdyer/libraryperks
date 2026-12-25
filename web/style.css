@@ -91,3 +91,77 @@ header,footer,.cardart,#find,.controls,.actions,#more,.method,.intro label{displ
 main,#main{width:100%}article{break-inside:avoid}.bar{print-color-adjust:exact}
 #list{grid-template-columns:1fr 1fr}.links a:after{content:" " attr(href);display:block;font-size:9pt;overflow-wrap:anywhere}
 }
+/* The directory, discovery shelf and game share the same reading area. */
+.mast{padding-bottom:30px}
+.hero{padding:19px 0}.cardart{max-height:205px}
+.modes{margin:-26px auto 14px;display:flex;gap:5px;padding:5px;background:var(--card);border-radius:14px;border:1px solid var(--edge);width:min(100%,670px);scroll-margin:20px;box-shadow:0 4px #103c3912}
+.modes button{flex:1;border:0;border-radius:9px;padding:11px 3px}
+.modes button[aria-pressed=true],#shuffle,#feedback>button{background:var(--sun);color:var(--ink)}
+#shuffle:hover,#feedback>button:hover{background:#ffb57f}
+#directory #find{margin-top:0}
+#shelf,#game{background:var(--card);border:1px solid var(--edge);padding:clamp(14px,2vw,26px);border-radius:20px;box-shadow:0 5px #103c3912}
+.picker{display:grid;grid-template-columns:1.4fr 1fr auto;align-items:end;gap:14px}
+#shuffle{height:45px;border-color:var(--ink);padding-inline:18px}
+.quick{display:flex;gap:6px;margin:16px 0}
+.quick button{flex:1 0 0;padding:7px 2px;font-size:.79rem;max-width:130px;line-height:1.18;display:grid;justify-items:center;gap:4px;align-content:start;background:#f4f8ef}
+.quick [aria-pressed=true],.quick button:hover{background:var(--mint);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+#shelf svg{display:block;stroke:var(--ink);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.quick svg{width:40px}
+.ticket{display:grid;grid-template-columns:26% auto;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:#fffdf0}
+.illustration{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--sun);border-right:2px dashed var(--ink);gap:8px}
+.illustration svg{width:72%;max-height:153px;transform:rotate(-6deg)}
+.illustration span{font-size:.93rem}
+@media(prefers-reduced-motion:no-preference){
+ .illustration svg{animation:stamp .26s ease-out}
+ @keyframes stamp{from{transform:scale(.75) rotate(8deg)}}
+}
+.evidence{padding:clamp(14px,2vw,26px);display:grid;align-content:center;gap:8px}
+.evidence .stamp,#round .stamp{color:var(--link)}
+.evidence strong,.wrong{color:var(--accent)}
+.evidence h2{font-size:clamp(1.8rem,3.2vw,2.55rem)}
+.perkActions,.steps{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.94rem}
+.evidence .perkActions{margin-top:4px;gap:14px}
+#shelf>.perkActions,.steps{justify-content:center}
+.steps{gap:14px;margin:12px 0}
+.steps button{font-size:1.15rem;padding:6px 14px}
+button:disabled{cursor:default;opacity:.64}
+.steps button:disabled:hover,.answers button:disabled:hover{background:var(--card);color:var(--ink)}
+#shelf>.sub{text-align:center;margin-top:12px}
+#seeSaved{display:block;margin:16px auto;background:var(--ink);color:white}
+#game{max-width:860px;margin:auto}
+#prompt{margin:10px 0 18px;max-width:36ch}
+.answers{display:flex;gap:8px}
+.answers button{flex:1;padding:14px}
+.answers .right:disabled,.answers .right:disabled:hover{background:var(--mint);color:var(--ink);border:2px solid var(--ink);opacity:1}
+.answers .wrong:disabled,.answers .wrong:disabled:hover{background:#ffede0;opacity:1;text-decoration:line-through}
+#feedback h3{margin:22px 0 10px}
+#feedback .evidence{background:#f5f3dd;border-radius:10px}
+#feedback>button{margin-top:12px}
+@media(max-width:860px){
+ .quick{display:none}
+ .picker{margin-bottom:14px}
+ .ticket{grid-template-columns:23% auto}
+ .illustration span{text-align:center;font-size:.75rem}
+}
+@media(max-width:700px){
+ .hero{padding:14px 0}.cardart{top:45px}
+ h1{margin:9px 0 14px}
+ .modes button{font-size:.8rem}
+ .picker{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+ .picker label:first-child{grid-column:1/-1}
+ #shuffle{height:42px;padding-inline:10px;font-size:.8rem}
+ .ticket{display:block}
+ .illustration{flex-direction:row;border:0;border-bottom:2px dashed var(--ink);padding:7px;gap:14px}
+ .illustration svg{width:73px}
+ .illustration span{font-size:.89rem}
+ .evidence h2{font-size:1.63rem}
+ .evidence p{font-size:.95rem}
+ .evidence .stamp{font-size:.69rem}
+ .steps{font-size:.86rem;gap:7px}
+ .steps button{padding:6px 10px}
+ .answers{flex-direction:column}
+ .answers button{padding:11px}
+}
+@media print{
+ .modes,#seeSaved,.quick,.steps,.picker,.perkActions button,#feedback>button{display:none}
+}

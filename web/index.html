@@ -18,9 +18,9 @@
 <div id="main">
 <div class="hero">
 <div>
-<div class="stamp">Canada • Public libraries • 23 Dec 2026</div>
+<div class="stamp">Canada • Public libraries • 24 Dec 2026</div>
 <h1>What’s on your<br> <i>library card?</i></h1>
-<p>Find films, classes, newspapers and family records. Check what you can use at home and when you’ll need to visit a branch.</p>
+<p>Repair diagrams, jazz or a movie tonight? Explore 17 libraries.</p>
 {{COMMITMENTS}}
 </div>
 <svg class="cardart" role="img" aria-label="Illustrated public library card with a stack of colourful books" viewBox="0 0 440 240">
@@ -43,6 +43,64 @@
 </div>
 </div>
 <main class="wrap">
+<div class="modes" id="modes" role="group" aria-label="Explore Library Perks" hidden>
+<button id="discoverMode">Find a perk</button>
+<button id="gameMode">Play 5 rounds</button>
+<button id="directoryMode">Directory</button>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pic-garage" viewBox="0 0 100 80">
+<path fill="#fffdf1" d="M55 39l16-16A15 15 0 0 1 91 6L80 17l4 7 13-10q4 21-19 19L66 46Z"/>
+<path fill="#9ddfd3" d="M16 45l10-21q2-4 8-4h25q5 0 7 4l10 21"/>
+<path d="M46 21v21M10 39h9m55 0h9"/>
+<path stroke-width="12" d="M21 61v9m50-9v9"/>
+<rect x="10" y="43" width="72" height="21" rx="8" fill="#ff8463"/>
+<path d="M36 56h20M36 51h20"/><g fill="#fff8da"><circle cx="22" cy="53" r="6"/><circle cx="70" cy="53" r="6"/></g>
+</symbol>
+<symbol id="pic-tree" viewBox="0 0 100 80">
+<path d="M25 25v13h50V25M50 38v16"/><g fill="#a4dac6"><circle cx="25" cy="20" r="16"/><circle cx="75" cy="20" r="16"/></g>
+<circle cx="50" cy="60" r="16" fill="#ff8463"/><path d="M19 17h1m10 0h1m38 0h1m10 0h1m-37 40h1m10 0h1M20 24q5 6 10 0m40 0q5 6 10 0M45 64q5 6 10 0"/></symbol>
+<symbol id="pic-food" viewBox="0 0 100 80">
+<path d="M36 24q6-4 0-10t0-10m14 20q6-4 0-10t0-10m14 20q6-4 0-10t0-10M8 45h84"/>
+<path d="M19 39h62v24q0 10-10 10H29q-10 0-10-10Z" fill="#ff8463"/>
+<path d="M42 32v-6h16v6M14 40q36-20 72 0Z" fill="#fffdf1"/><path d="M28 48v13" stroke="#fffdf1"/></symbol>
+<symbol id="pic-stage" viewBox="0 0 100 80">
+<circle cx="43" cy="42" r="33" fill="#204b4a"/><circle cx="43" cy="42" r="14" fill="#ff8463"/><circle cx="43" cy="42" r="4" fill="#fff"/>
+<path d="M20 38q1-12 15-17m32 25q-2 11-13 16" stroke="#a2dbca"/>
+<path d="M77 38V11l15 6v8l-15-6" fill="#fff"/><ellipse cx="70" cy="38" rx="8" ry="6" fill="#fff"/></symbol>
+<symbol id="pic-cinema" viewBox="0 0 100 80">
+<path fill="#a2dbca" d="M13 27h74v44H13Z"/><path fill="#fffdf1" d="M10 15L84 4l2 12-74 11Z"/><path d="M15 20l5-7m13 4 5-7m13 4 5-7m13 4 5-6" stroke-width="6"/>
+<path fill="#ff8463" d="M42 35l22 14-22 14Z"/></symbol>
+<symbol id="pic-talk" viewBox="0 0 100 80">
+<path fill="#fffdf1" d="M7 6h59v39H34L18 58V45H7Z"/><path d="M20 19h30M20 30h18"/>
+<path fill="#ff8463" d="M45 32h48v30H82v13L66 62H45Z"/><path d="M56 47h1m11 0h1m11 0h1" stroke-width="5"/></symbol>
+<symbol id="pic-pen" viewBox="0 0 100 80">
+<path fill="#ff8463" d="M13 71l6-24 47-44 20 20-48 44Z"/><path fill="#fffdf1" d="M13 71l6-24 19 20Z"/><path d="M28 57l48-44M51 70h40M55 13l20 20"/></symbol>
+<symbol id="pic-news" viewBox="0 0 100 80">
+<path fill="#a2dbca" d="M15 24H6v38q0 9 10 9h62V24Z"/><path fill="#fffdf1" d="M10 70q10 0 10-8V8h71v52q0 11-10 11H10Z"/>
+<path stroke-width="6" d="M32 21h46"/><rect x="31" y="32" width="20" height="26" fill="#ff8463"/><path d="M61 32h18m-18 9h18m-18 9h18m-18 9h18"/></symbol>
+<symbol id="pic-book" viewBox="0 0 100 80">
+<path fill="#ff8463" d="M5 17h90v54H5Z"/><path fill="#fffdf1" d="M12 8q19-4 38 7 19-11 38-7v50q-18-4-38 9-20-13-38-9Z"/><path d="M50 15v50m9-32 10-7 10 1m-58-6 10 1 8 4m-18 6 10 1 8 4"/></symbol>
+<symbol id="pic-study" viewBox="0 0 100 80">
+<path d="M61 48l24 20" stroke-width="15"/><circle cx="41" cy="33" r="28" fill="#a2dbca"/><circle cx="41" cy="33" r="19" fill="#fffdf1"/><path d="M31 32q2-7 8-9"/></symbol>
+</defs></svg>
+<section id="shelf" hidden aria-label="Find a library activity">
+<div class="picker">
+<label>My library<select id="where"><option value="">Any of the featured libraries</option></select></label>
+<label>I want to<select id="want"></select></label>
+<button id="shuffle">✦ Surprise me</button>
+</div>
+<div class="quick" id="quick"></div>
+<div id="feature" aria-live="polite"></div>
+<div class="steps"><button id="previous" aria-label="Previous perk in this activity">←</button><b id="position" aria-live="polite"></b><button id="next" aria-label="Next perk in this activity">→</button></div>
+<div class="perkActions"><button id="moreHere"></button><button id="compareService"></button></div>
+<p class="sub">Selected examples only. Your library may offer more. Use Directory to search by city or service.</p>
+</section>
+<section id="game" aria-label="Library quiz" hidden>
+<div id="round"></div>
+<div id="feedback" aria-live="polite"></div>
+</section>
+<div id="directory">
 <section id="find" aria-label="Search library benefits">
 <div class="fields">
 <label>Search a place, service or topic<input id="q" type="search" autocomplete="off" placeholder="Try Langley, jazz or family"></label>
@@ -68,15 +126,17 @@
 <div id="list"></div><button id="more" hidden>See more</button>
 <noscript><p>Enable JavaScript to filter the directory. You can also <a href="./data/resources.json">read the data and source links</a>.</p></noscript>
 </section>
+</div>
+<button id="seeSaved" hidden></button>
 <!-- common-use-links -->
 <section class="method"><h2>Before you sign in</h2>
 <p>Use the library’s own link. This directory never needs your card number, PIN or address. A reciprocal or visitor card may have different privileges. Check with the library if your card type isn’t covered.</p>
 <p id="coverage"></p>
 <details><summary>What is included and how is it checked?</summary>
-<p>Each listing is one service at one library system. The official library or government pages beside it describe who can use it and any published limits. These examples don’t cover every local benefit. An empty search means we have no matching listing.</p>
+<p>We checked the directory on December 23, 2026 and expanded Fraser Valley on December 24. Each listing is one service at one library system. The official library or government pages beside it describe who can use it and any published limits. These examples don’t cover every local benefit. An empty search means we have no matching listing.</p>
 <p>Kanopy tickets and hoopla borrows are different units. The chart divides a published monthly ticket allowance by your selected cost and rounds down. It assumes no tickets spent yet and excludes ticket-free titles, unclear limits and sources that disagree. Click a bar for the linked evidence.</p>
 <p>Some accounts require a separate provider sign-up. “Branch only” applies when the source specifically requires a visit. “Check terms” means details are incomplete. Use <a href="./data/resources.json">the complete reviewed directory</a> to inspect the records.</p></details>
-<p>Search and saves stay in this tab. Reloading clears the shortlist. Page links include only public filters and the sample ticket cost. Service links take you to the library. CoolCode counts aggregate visits.</p>
+<p>Search and saves stay in this tab. Reloading clears the shortlist. Page links include only public listings, modes, filters and the sample ticket cost. Service links take you to the library. CoolCode counts aggregate visits.</p>
 <p>Also explore <a href="https://coolcode.ca/libraryworkbench/">Library Workbench</a> for 3D printing costs and digitization services.</p>
 </section>
 <footer><a href="https://coolcode.ca/">CoolCode.ca</a> {{ISSUE_LINK}}</footer>

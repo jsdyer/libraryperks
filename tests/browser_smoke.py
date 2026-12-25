@@ -44,15 +44,65 @@ with sync_playwright() as api:
         with page.expect_download() as download:page.click('#export')
         assert len(list(csv.reader(download.value.path().open())))==2
         page.click('[data-service=ancestry]')
-        assert page.locator('article').count()==4
+        assert page.locator('article').count()==5
         page.fill('#q','azzzzz')
         assert page.is_disabled('#export')
         page.click('#reset')
         page.click('#more')
         assert page.locator('article').count()==24
         page.click('[data-system=fraser-valley]')
-        assert page.locator('article').count()==10
+        assert page.locator('article').count()==12
+        assert '28 listings' in page.inner_text('#count')
         fits()
+        page.goto(base+'#perk=fraser-valley--bchistory')
+        page.wait_for_selector('#feature h2')
+        assert 'Yukon' in page.inner_text('#feature')
+        assert page.input_value('#want')=='news'
+        page.click('#next')
+        assert 'PressReader' in page.inner_text('#feature')
+        page.click('#previous')
+        page.click('#feature button[data-save]')
+        page.click('#seeSaved')
+        assert 'BC Historical Newspapers' in page.inner_text('#list')
+        page.click('#discoverMode')
+        page.select_option('#where','fraser-valley')
+        page.select_option('#want','garage')
+        assert 'Auto Repair' in page.inner_text('#feature')
+        assert page.locator('#feature a').first.get_attribute('href').endswith('/auto-repair-source')
+        assert page.is_disabled('#next')
+        assert 'local=1' in page.url
+        page.reload()
+        page.wait_for_selector('#feature h2')
+        assert page.is_hidden('#seeSaved')
+        assert page.input_value('#where')=='fraser-valley'
+        page.click('#shuffle')
+        assert 'Auto Repair' not in page.inner_text('#feature')
+        for j in range(page.locator('#want option').count()):
+            page.select_option('#want',index=j)
+            assert 'Fraser Valley' in page.text_content('#feature')
+            fits()
+        page.select_option('#want','cinema')
+        page.click('#compareService')
+        assert page.locator('#bars a').count()==6
+        page.click('#gameMode')
+        assert '#quiz=1' in page.url
+        for j,answer in enumerate([1,0,2,1,2]):
+            page.locator('.answers button').nth(answer).press('Enter')
+            assert f'{j+1} of 5 points' in page.inner_text('#feedback')
+            assert page.locator('.answers button:enabled').count()==0
+            assert page.locator('#feedback a').first.get_attribute('href').startswith('https://')
+            fits()
+            page.click('#feedback>button')
+        page.locator('.answers button').first.click()
+        assert '0 of 5 points' in page.inner_text('#feedback')
+        page.click('#directoryMode')
+        page.click('#gameMode')
+        assert page.locator('.wrong').count()==1
+        page.goto(base+'#perk=unknown')
+        page.wait_for_selector('#feature h2')
+        assert page.is_visible('#shelf')
+        fits()
+
         assert not errors,errors
         page.close()
     browser.close()

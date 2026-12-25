@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "libraries": [
     {
       "id": "fraser-valley",
@@ -195,8 +195,9 @@
       "name": "Auto Repair Source",
       "topic": "Research",
       "access": "resident",
-      "rule": "Look up repair diagrams and printable maintenance instructions. FVRL card and residence in a community with a branch required.",
+      "rule": "Find printable repair diagrams and maintenance instructions at home or at a branch. You need an FVRL card and must live in a community with a branch.",
       "sources": [
+        "https://www.fvrl.bc.ca/auto-repair-source",
         "https://www.fvrl.bc.ca/digital-library"
       ]
     },
@@ -205,9 +206,10 @@
       "service": "bchistory",
       "name": "BC Historical Newspapers",
       "topic": "News",
-      "access": "resident",
-      "rule": "Find old ads and photographs in digitized B.C. newspapers. FVRL limits its collection to local cardholders.",
+      "access": "mixed",
+      "rule": "Search old ads, photos and articles in B.C. newspapers. Anyone in British Columbia or Yukon can log in from the library’s guide on a computer or mobile device.",
       "sources": [
+        "https://www.fvrl.bc.ca/bc-historical-newspapers",
         "https://www.fvrl.bc.ca/digital-library"
       ]
     },
@@ -219,6 +221,7 @@
       "access": "resident",
       "rule": "Search Canadian newspapers, including coverage from smaller communities. Use a local FVRL card.",
       "sources": [
+        "https://www.fvrl.bc.ca/canadian-newsstream",
         "https://www.fvrl.bc.ca/digital-library"
       ]
     },
@@ -242,7 +245,8 @@
       "access": "resident",
       "rule": "Learn a new software package or a creative skill. FVRL requires a card and residence in a community with an FVRL branch.",
       "sources": [
-        "https://www.fvrl.bc.ca/digital-library?page=2"
+        "https://www.fvrl.bc.ca/linkedin-learning",
+        "https://www.fvrl.bc.ca/digital-library"
       ]
     },
     {
@@ -253,7 +257,8 @@
       "access": "resident",
       "rule": "Practise everyday conversations. Use a card registered to a community served by FVRL.",
       "sources": [
-        "https://www.fvrl.bc.ca/digital-library?page=2"
+        "https://www.fvrl.bc.ca/mango-languages",
+        "https://www.fvrl.bc.ca/digital-library"
       ]
     },
     {
@@ -261,10 +266,11 @@
       "service": "pressreader",
       "name": "PressReader",
       "topic": "News",
-      "access": "resident",
-      "rule": "Read international newspapers and magazines. FVRL restricts its online collections to cardholders in its service area.",
+      "access": "mixed",
+      "rule": "Read newspapers and magazines on site at any FVRL branch. For continued access away from the library, sign in through a browser with your library card number and PIN.",
       "sources": [
-        "https://www.fvrl.bc.ca/digital-library?page=2"
+        "https://www.fvrl.bc.ca/pressreader",
+        "https://www.fvrl.bc.ca/digital-library"
       ]
     },
     {
@@ -275,7 +281,8 @@
       "access": "resident",
       "rule": "Play classical music, soundtracks or classic rock and read the album notes. For local FVRL cardholders.",
       "sources": [
-        "https://www.fvrl.bc.ca/digital-library?page=2"
+        "https://www.fvrl.bc.ca/naxos-music-library",
+        "https://www.fvrl.bc.ca/digital-library"
       ]
     },
     {
@@ -286,7 +293,8 @@
       "access": "resident",
       "rule": "Build a jazz playlist with the library’s Naxos subscription. Local FVRL card required.",
       "sources": [
-        "https://www.fvrl.bc.ca/digital-library?page=2"
+        "https://www.fvrl.bc.ca/naxos-jazz",
+        "https://www.fvrl.bc.ca/digital-library"
       ]
     },
     {
@@ -297,6 +305,223 @@
       "access": "resident",
       "rule": "Pair children’s stories with nonfiction for young readers in an FVRL community.",
       "sources": [
+        "https://www.fvrl.bc.ca/bookflix",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "ancestry",
+      "name": "Ancestry Library Edition",
+      "topic": "Research",
+      "access": "branch",
+      "rule": "Search family records on a library computer or branch Wi-Fi. FVRL says its subscription ends December 31, 2026. Check the library before visiting.",
+      "sources": [
+        "https://www.fvrl.bc.ca/ancestry-library-edition",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "bc-french",
+      "name": "Bibliothèque numérique de la Colombie-Britannique",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Read French books for adults and young readers in a browser or the Aldiko app. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/bibliotheque-numerique-de-la-colombie-britannique",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "book-index",
+      "name": "Book Index with Reviews",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Look up reviews and reading levels before choosing your next book. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/book-index-reviews",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "cela",
+      "name": "CELA",
+      "topic": "Books",
+      "access": "special",
+      "rule": "Accessible formats include braille and DAISY books. People with perceptual disabilities can register with FVRL Outreach Services using their card.",
+      "sources": [
+        "https://www.fvrl.bc.ca/cela-centre-equitable-library-access",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "health",
+      "name": "Consumer Health Complete",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Search magazines, ebooks and journals. FVRL lists a subscription end date of December 31, 2026. Check current access. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/consumer-health-complete",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "reports",
+      "name": "Consumer Reports",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Compare product ratings for cars and household purchases from home or at a branch. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/consumer-reports",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "creativebug",
+      "name": "Creativebug",
+      "topic": "Courses",
+      "access": "resident",
+      "rule": "Start an art or craft project with video lessons, patterns and written instructions. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/creativebug",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "explora",
+      "name": "Explora Canada",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Try guided research for kindergarten through Grade 8. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/explora-canada",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "teachers",
+      "name": "Explora Educator’s Edition",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Plan a class with sample lessons and curriculum resources. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/explora-educators-edition",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "funk",
+      "name": "Funk & Wagnall’s New World Encyclopedia",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Look up a topic in a general encyclopedia from home or at the library. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/funk-wagnalls-new-world-encyclopedia",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "kanopy",
+      "name": "Kanopy",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Watch films, documentaries and TV with a Kanopy account. Check your allowance in Kanopy. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/kanopy",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "kanopy-kids",
+      "name": "Kanopy Kids",
+      "topic": "Films & music",
+      "access": "resident",
+      "rule": "Find animated books and educational shows for children. Sign in with a Kanopy account. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/kanopy-kids",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "lista",
+      "name": "Library, Information Science & Technology Abstracts with Full Text",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Explore how libraries classify books, catalogue information and track citations. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/library-information-science-technology-abstracts-full-text",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "masterfile",
+      "name": "MasterFILE Premier",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Search full articles from general magazines on science, business, education and health. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/masterfile-premier",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "nnels",
+      "name": "NNELS",
+      "topic": "Books",
+      "access": "special",
+      "rule": "Download accessible books for people with perceptual disabilities. Ask library staff about registration and the eligibility declaration.",
+      "sources": [
+        "https://www.fvrl.bc.ca/nnels-national-network-equitable-library-service",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "primary-search",
+      "name": "Primary Search",
+      "topic": "Research",
+      "access": "resident",
+      "rule": "Look up magazine stories and encyclopedia entries for elementary school readers. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/primary-search",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "solaro",
+      "name": "Solaro",
+      "topic": "Courses",
+      "access": "resident",
+      "rule": "Practise with lessons and tests for B.C. grades 3 through 12. Use your library card to set up your login. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/solaro",
+        "https://www.fvrl.bc.ca/digital-library"
+      ]
+    },
+    {
+      "library": "fraser-valley",
+      "service": "tumble",
+      "name": "TumbleBooks",
+      "topic": "Books",
+      "access": "resident",
+      "rule": "Listen to a narrated picture book and follow the highlighted words together. Local FVRL card required.",
+      "sources": [
+        "https://www.fvrl.bc.ca/tumblebooklibrary",
         "https://www.fvrl.bc.ca/digital-library"
       ]
     },

@@ -1,7 +1,7 @@
 {
   "id": "libraryperks",
   "title": "Library Perks",
-  "description": "Compare what Canadian library cards unlock, from movies and newspapers to courses and family records. Check access rules and follow the library’s own link.",
+  "description": "Find repair diagrams, music, family records and films with a Canadian library card. Play five rounds, check access rules or compare film tickets.",
   "category": "places",
   "tags": [
     "libraries",
@@ -13,7 +13,11 @@
     "Libby",
     "courses",
     "genealogy",
-    "streaming"
+    "streaming",
+    "auto repair",
+    "library quiz",
+    "recipes",
+    "jazz"
   ],
   "icon": "library-big",
   "url": "/libraryperks/",
@@ -22,6 +26,6 @@
   "access": "browser",
   "data_info": {
     "mode": "reference",
-    "detail": "Selected digital services and access conditions from Canadian public library websites. Checked December 23, 2026. Availability can change."
+    "detail": "Selected digital services and access conditions from Canadian public library websites. Checked December 23–24, 2026. Availability can change."
   }
 }
